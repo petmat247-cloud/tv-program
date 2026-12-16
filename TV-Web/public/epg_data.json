@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:57:42Z",
+  "generated_at": "2026-12-16T15:52:03Z",
   "sources": {
     "ct": "https://www.ceskatelevize.cz/services-old/programme/xml/schedule.php",
     "xmltv": "https://epg.lat/files/cz.xml.gz"
@@ -11,265 +11,6 @@
       "logo": "https://www.sms.cz/kategorie/televize/bmp/loga/velka/nova.png",
       "source": "epg.lat",
       "programmes": [
-        {
-          "title": "Koncert Želim život",
-          "start": "2026-12-15T19:20:00Z",
-          "stop": "2026-12-15T23:00:00Z",
-          "description": "Družimo se uz brojna poznata imena naše glazbene scene i zajedno dajemo nadu u život. Tradicionalni božićni humanitarni koncert „Želim život“ svake godine ispunjava blagdansko razdoblje glazbom i zajedništvom. Zaklada Ana Rukavina već 20 godina kroz glazbu i zajedništvo širi poruku nade i humanosti.",
-          "category": null
-        },
-        {
-          "title": "Mentalista",
-          "start": "2026-12-15T22:45:00Z",
-          "stop": "2026-12-15T23:45:00Z",
-          "description": "Patrick pomáhá FBI najít vraha několika agentů vyšetřujících drogové případy. Podezřelým je Paco Perez, jenž má vazby na kolumbijský drogový kartel. Patricka ale spíše zaujme mladá dáma Crystal. Zachycené zvuky z nalezené videonahrávky přivedou vyšetřovatele do skladiště, kde jsou nalezena další tři těla mrtvých. Patrick pomáhá FBI odhalit šéfa drogového gangu. Během vyšetřování ho zaujme dívka Crystal a domlouvá si s ní schůzku. Nakonec se ukáže, že právě Crystal je tou, která má kontrolu nad veškerými obchody s drogami ve městě. Na jachtě Crystal na Patricka vytáhne zbraň, on se stihne zachránit skokem z lodi do moře.",
-          "category": "Krimi"
-        },
-        {
-          "title": "U formi za Božić",
-          "start": "2026-12-15T23:00:00Z",
-          "stop": "2026-12-16T00:45:00Z",
-          "description": "Audrey, fitness trenérka posedlá Vánocemi, si začne sváteční románek se šarmantním, tajemným podnikatelem. Audrey se poté, co přišla o své podnikání v posilovně v New Yorku a její přítel ji požádal o pauzu ve vztahu, vrací do svého rodného města, vánoční atmosférou posedlé horské vesničky Mistletoe v Montaně. Plná entuziasmu a s nakažlivým úsměvem se opět potýká se svým ovdovělým otcem Edgarem, nejlepší kamarádkou Lisou a vede hodiny aerobiku v oblíbeném rekreačním centru. Radost ji opustí, když se dozví, že kvůli škrtům v rozpočtu centrum zavřou. Horší je, že lyžařské středisko chce odkoupit... pozemek a otevřít hotelový komplex, který zprivatizuje rekreační centrum a začlení jej do nového zaříze ní, které by zdecimovalo místní podniky. S tímto cílem je ve městě manažer společnosti Griffin, který okouzlí členy městské rady, aby hlasovali pro návrh jeho společnosti. Audrey se okamžitě znelíbí a zpochybní všechny jeho hodnoty, avšak duch Vánoc, který dokáže napravit všechny křivdy a spojit nepřátele, dává naději na sváteční romanci.",
-          "category": "Romantický"
-        },
-        {
-          "title": "Mentalista",
-          "start": "2026-12-15T23:45:00Z",
-          "stop": "2026-12-16T00:45:00Z",
-          "description": "Programátor, jehož firma pracuje pro Pentagon, zemře záhadnou smrtí a Patrick odhalí špionáž, které se překvapivě dopouštěla sekretářka. Mezitím Lisbonovou kontaktuje dávný kolega Ardiles, jenž se domnívá, že je odposloucháván. Lisbonová ho odkáže na Van Peltovou a Rigsbyho. Ti odhalí zneklidňující fakt, že je odposloucháváno i 12 bývalých členů CBI. Tím rieši prípad vraždy nevýznamného zamestnanca spoločnosti, ktorá má tajný kontrakt s Pentagonom. Vyšetrovanie odhalí, že mŕtvy objavil vo firme krtka, ktorý vynášal tajné informácie o kontrakte s Pentagonom. Medzitým požiada Lisbonovú o pomoc jej bývalý kolega Osvaldo Ardiles. Domnieva sa, že jeho telefón ktosi odpočúva. Lisbonová ho odkáže na Rigsbyho s Van Peltovou, ktorí majú sledovaciu živnosť. Odhalia hroznú skutočnosť. Ardilesov mobil nebol jediný odpočúvaný. Odpočúvaní sú aj... Lisbonová, Jane, Abbott, Fisherová a dokonca Rigsby s Van Peltovou. A nakoniec nájdu Ardilesa zavraždeného.",
-          "category": "Krimi"
-        },
-        {
-          "title": "Dr. House",
-          "start": "2026-12-16T00:45:00Z",
-          "stop": "2026-12-16T01:30:00Z",
-          "description": "House se musí vyrovnat se skutečně krizovou situací. Cuddyová objeví ve své moči krev a zdá se, že trpí rakovinou ledvin. Svérázný lékař situaci velmi těžce nese a není schopen se soustředit na léčbu svého pacienta, kterým je mladík s nejasnými příznaky zvracení krve. Tentokrát se House musí vyrovnat se skutečně krizovou situací. Cuddyová objeví ve své moči krev a zdá se, že trpí rakovinou ledvin. House to těžce nese a není schopen se soustředit na léčbu pacienta s nejasnými příznaky zvracení krve. House však není schopen ani Cuddyovou navštívit, když se zdá, že umírá. Taub zjistí, že pacientovy příznaky souvisejí s jeho hrátkami s doma vyráběnými bombami. Cuddyová se s Housem rozejde poté, co zjistí, že za ní přišel, až když začal znovu brát vicodin.",
-          "category": "Drama"
-        },
-        {
-          "title": "Stranac",
-          "start": "2026-12-16T00:45:00Z",
-          "stop": "2026-12-16T02:35:00Z",
-          "description": "Obchodníku Quanovi zabijí při bombovém teroristickém útoku v Londýně dceru. Rozhodne se vzít věci do vlastních rukou a vrahy najít. Je přesvědčen, že do zločinu je nějakým způsobem zapleten i politik Liam. Jelikož mu Liam nechce poskytnout pomoc, nastraží bombu. Quan je majitelem čínské restaurace a tragicky přišel o svou dceru. Jeho dcera Fan si šla vyzvednout šaty na maturitní ples, když došlo v obchůdku k výbuchu. K výbuchu se přihlásila Irská republikánská armáda IRA. Quan se snaží nejprve získat jména atentátníků od velitele protiteroristické jednotky, ale nepochodí. Potom uvidí v televizi rozhovor s irským náměstkem ministra Liamem Hennessym a rozhodne se ho kontaktovat. Když u něj také nepochodí, rozhodne se mu dát varování jako bývalý... příslušník speciálních sil. Oba se snaží o jediné, získat seznam teroristů. Začíná tak hra, kdo z koho.",
-          "category": "Akční"
-        },
-        {
-          "title": "Kriminálka Las Vegas",
-          "start": "2026-12-16T01:30:00Z",
-          "stop": "2026-12-16T02:20:00Z",
-          "description": "CSI tým je přivolaný k autonehodě, při které zahynuli tři řidiči. Jenže při ohledání místa je objeven další mozek, který s určitostí vypadl z jednoho z aut. Skutečně se ukáže, že v jednom autě se nachází chladící příruční box, ve kterém byl mozek převážen. Po srážce tří aut se na místě nehody najde kromě tří mrtvých řidičů ještě jeden mozek bez těla. Skutečně se ukáže, že v jednom autě se nachází chladící příruční box, ve kterém byl mozek převážen. Zřejmě ho vezl jeden z řidičů, muž s poměrně pestrým trestním rejstříkem. Krátce poté je nahlášeno noční vloupání do márnice, kde skutečně byl jednomu z mrtvých mozek amatérsky vyoperován. Vše, včetně testů DNA, svědčí o tom, že mozek nalezený při autonehodě mrtvému nepatřil.",
-          "category": "Krimi"
-        },
-        {
-          "title": "Tajemná říše Matěje Houšky",
-          "start": "2026-12-16T02:20:00Z",
-          "stop": "2026-12-16T03:05:00Z",
-          "description": "Poslední díl sezóny sleduje Matěje během celého roku u jednoho potoka - od jarního rybaření až po letní sucho, kdy potok téměř vysychá. Matěj navštíví s dědou zbrojní hamr, prozkoumá okolí včetně Čertovy skály a roubené kaple, a ukáže nám, jak můžou rostliny posloužit jako přírodní lékárna. Matěj zkusí chytit pstruha a za bouřky také svého vytouženého lipana.",
-          "category": "Dobrodružný"
-        },
-        {
-          "title": "FBI: Najtraženiji",
-          "start": "2026-12-16T02:35:00Z",
-          "stop": "2026-12-16T02:55:00Z",
-          "description": "Případy speciální jednotky FBI, která pátrá po nejhledanějších zločincích Spojených států. Tým, který pracuje jako tajná vládní jednotka, vede agent Jess LaCroix. Akční kriminální seriál sleduje práci členů speciální jednotky FBI, která pátrá po největších zločincích na útěku. Cílem federálních agentů je dopadnout extrémně nebezpečné kriminálníky, kteří si vysloužili své místo na seznamu nejhledanějších zločinců Spojených států.",
-          "category": "Akční"
-        },
-        {
-          "title": "Astro savjetnik",
-          "start": "2026-12-16T02:55:00Z",
-          "stop": "2026-12-16T04:05:00Z",
-          "description": "Naši voditelji su vrhunski stručnjaci koji su se godinama usavršavali i trenirali svoje prirodno urođene sposobnosti da saznaju istinu za druge ljude.",
-          "category": null
-        },
-        {
-          "title": "Babicovy dobroty II",
-          "start": "2026-12-16T03:05:00Z",
-          "stop": "2026-12-16T03:30:00Z",
-          "description": "8.(Krůta s bramborovým salátem) Šéfkuchař Jiří Babica vaří s českými a moravskými kuchařkami dobroty, které znáte, a přidává nápady, které vás ještě nenapadly (2009).",
-          "category": null
-        },
-        {
-          "title": "Ulice",
-          "start": "2026-12-16T03:30:00Z",
-          "stop": "2026-12-16T04:15:00Z",
-          "description": "Koldovo rozhodnutí požádat Lauru o ruku všechny překvapilo. Největší šok prožil Pavel, který si nepředstavoval, že se jeho dcera bude vdávat v sedmnácti. Za normálních okolností by Pavel propadl panice, tentokrát zůstává překvapivě klidný. Má totiž plán, jak na Koldu s Laurou vyzrát.",
-          "category": "Rodinný"
-        },
-        {
-          "title": "Dnevnik Nove TV",
-          "start": "2026-12-16T04:05:00Z",
-          "stop": "2026-12-16T05:05:00Z",
-          "description": "Najgledanija središnja informativna emisija u zemlji gledateljima svake večeri donosi najvažnije i najrelevantnije informacije iz zemlje i svijeta.",
-          "category": null
-        },
-        {
-          "title": "Televizní noviny",
-          "start": "2026-12-16T04:15:00Z",
-          "stop": "2026-12-16T05:00:00Z",
-          "description": "Hlavní zpravodajská relace TV Nova přináší přehled nejdůležitějších událostí doma i ve světě. Pravidelné zpravodajství vás seznámí s nejčerstvějšími událostmi posledních okamžiků. Aktuality z domácí politické scény, kulturní novinky a případně i přímé zpravodajství.",
-          "category": null
-        },
-        {
-          "title": "Snídaně s Novou",
-          "start": "2026-12-16T05:00:00Z",
-          "stop": "2026-12-16T07:30:00Z",
-          "description": "Aktuální dění, zajímaví hosté, hudba, užitečné tipy i témata, která hýbou našimi životy, to všechno s lehkostí, nadhledem a dobrou náladou. Snídaně s Novou – místo, kde se potkávají informace, emoce i obyčejné lidské příběhy.",
-          "category": null
-        },
-        {
-          "title": "Spužva Bob Skockani V",
-          "start": "2026-12-16T05:05:00Z",
-          "stop": "2026-12-16T05:30:00Z",
-          "description": "(SpongeBob SquarePants V) Umjesto broda za ljetni kamp, Spužva Bob i Patrik greškom se ukrcaju na brod pun zatvorenika. U međuvremenu, izgube se tijekom jedne od Luninih ekstremnih ekspedicija i moraju preživjeti u divljini.",
-          "category": null
-        },
-        {
-          "title": "Dora i prijatelji",
-          "start": "2026-12-16T05:30:00Z",
-          "stop": "2026-12-16T05:55:00Z",
-          "description": "Dora, Pablo, and Kate travel to a magical train station to find Mono, Miguel.",
-          "category": "Animovaný"
-        },
-        {
-          "title": "Zauvijek susjedi",
-          "start": "2026-12-16T05:55:00Z",
-          "stop": "2026-12-16T06:30:00Z",
-          "description": null,
-          "category": "Komedie"
-        },
-        {
-          "title": "Zauvijek susjedi",
-          "start": "2026-12-16T06:30:00Z",
-          "stop": "2026-12-16T07:05:00Z",
-          "description": null,
-          "category": "Komedie"
-        },
-        {
-          "title": "Nad lipom 35",
-          "start": "2026-12-16T07:05:00Z",
-          "stop": "2026-12-16T08:30:00Z",
-          "description": null,
-          "category": "Komedie"
-        },
-        {
-          "title": "Ulice",
-          "start": "2026-12-16T07:30:00Z",
-          "stop": "2026-12-16T08:35:00Z",
-          "description": "Koldovo rozhodnutí požádat Lauru o ruku všechny překvapilo. Největší šok prožil Pavel, který si nepředstavoval, že se jeho dcera bude vdávat v sedmnácti. Za normálních okolností by Pavel propadl panice, tentokrát zůstává překvapivě klidný. Má totiž plán, jak na Koldu s Laurou vyzrát.",
-          "category": "Rodinný"
-        },
-        {
-          "title": "In Magazin",
-          "start": "2026-12-16T08:30:00Z",
-          "stop": "2026-12-16T08:50:00Z",
-          "description": "IN magazin donosi pregled najaktualnijih showbizz i lifestyle tema.",
-          "category": null
-        },
-        {
-          "title": "Muži v letu",
-          "start": "2026-12-16T08:35:00Z",
-          "stop": "2026-12-16T09:50:00Z",
-          "description": "Béda se stěhuje k Dáše a tu to málem stojí manželství. Přichází čas na osudové rozhodnutí. Béda musí na čas k Dáše. Svou přítomností ohrozí její vztah s Vladimírem. Pavel by se chtěl o Bédu taky starat, Matěj ale udělá klukovinu ve škole, kterou Bédovi pořádně zavaří. Béda udělá za vším tlustou čáru - a rozhodne se pro řešení které nikdo nečekal.",
-          "category": "Drama"
-        },
-        {
-          "title": "TV izlog",
-          "start": "2026-12-16T08:50:00Z",
-          "stop": "2026-12-16T09:15:00Z",
-          "description": null,
-          "category": null
-        },
-        {
-          "title": "TV izlog",
-          "start": "2026-12-16T09:15:00Z",
-          "stop": "2026-12-16T09:25:00Z",
-          "description": null,
-          "category": null
-        },
-        {
-          "title": "Zauvijek susjedi",
-          "start": "2026-12-16T09:25:00Z",
-          "stop": "2026-12-16T10:00:00Z",
-          "description": null,
-          "category": "Komedie"
-        },
-        {
-          "title": "Dr. House",
-          "start": "2026-12-16T09:50:00Z",
-          "stop": "2026-12-16T10:45:00Z",
-          "description": "Tým lékařů hledá příčinu vážného stavu mladého muže, hvězdy rodea, který po úspěšné jízdě na býku doslova strnul v manéži a zvíře ho napadlo. Situaci mají komplikovanou, neboť House těžce nese rozchod s Cuddyovou. Opět bere Vicodin a ve svém hotelovém pokoji střídá jednu prostitutku za druhou. Tým léčí hvězdu rodea, který po úspěšné jízdě na býku strnul v aréně a býk ho napadl. Lékaři hledají příčinu. House totiž opět bere vicodin a v hotelovém pokoji střídá prostitutky. Sice jen tak bokem radí týmu, co s pacientem, Wilson se však obává o jeho duševní zdraví. Proto naléhá na Cuddyovou, aby dala Houseovi druhou šanci. Nakonec House s týmem i přes nesouhlas Cuddyové provádí operaci srdce, při níž počítají se srdeční příhodou. Poté se House vrací k nezřízenému životu. Jen Wilson ví,... že jeho skok do bazénu z balkonu byl pokusem o sebevraždu.",
-          "category": "Drama"
-        },
-        {
-          "title": "Zauvijek susjedi",
-          "start": "2026-12-16T10:00:00Z",
-          "stop": "2026-12-16T10:35:00Z",
-          "description": null,
-          "category": "Komedie"
-        },
-        {
-          "title": "Cash or Trash",
-          "start": "2026-12-16T10:35:00Z",
-          "stop": "2026-12-16T11:35:00Z",
-          "description": null,
-          "category": null
-        },
-        {
-          "title": "Tescoma s chutí",
-          "start": "2026-12-16T10:45:00Z",
-          "stop": "2026-12-16T11:00:00Z",
-          "description": "Tříkrálový koláč Originální zábavná cooking show, v níž nejlepší čeští odborníci radí a ukazují divákovi, co všechno nabízí voňavý a chutný svět gastronomie.",
-          "category": null
-        },
-        {
-          "title": "Polední Televizní noviny",
-          "start": "2026-12-16T11:00:00Z",
-          "stop": "2026-12-16T11:20:00Z",
-          "description": "Aktuální zpravodajství TV Nova z domova i ze světa.",
-          "category": null
-        },
-        {
-          "title": "Polední Sportovní noviny",
-          "start": "2026-12-16T11:20:00Z",
-          "stop": "2026-12-16T11:24:00Z",
-          "description": "Sportovní zpravodajství, které nabízí souhrn nejdůležitějších událostí doma i ve světě.",
-          "category": null
-        },
-        {
-          "title": "Polední Počasí",
-          "start": "2026-12-16T11:24:00Z",
-          "stop": "2026-12-16T11:25:00Z",
-          "description": "Přehled aktuálního počasí a předpověď na následující dny.",
-          "category": null
-        },
-        {
-          "title": "Ordinace v růžové zahradě",
-          "start": "2026-12-16T11:25:00Z",
-          "stop": "2026-12-16T12:40:00Z",
-          "description": "Mára chce udělat v Kamenici velkou kariéru, nejdřív ale musí zničit Otu Kováře. Pomůže mu v tom zamilovaná dcera ředitele. Tereza se vrací do práce, chce začít znovu. V nemocnici jí ale už nikdo nevěří. Kolegové jí přisuzují dokonce i chyby, které neudělala. Jediným přítelem na oddělení pro Terezu zůstává Mára. Jonáš řeší podezření, že Františku ve škole šikanují spolužáci. Květa o problémech dcery nic neví a Jonáš jí vyčte, že na Františku nikdy nemá čas. Bibi a Marek vedou kurs první pomoci na základní škole a brzy zjistí, že být učiteli party pubertálních výrostků není vůbec jednoduché.",
-          "category": "Komedie"
-        },
-        {
-          "title": "Božićno okupljanje razreda",
-          "start": "2026-12-16T11:35:00Z",
-          "stop": "2026-12-16T13:00:00Z",
-          "description": "Bývalí spolužáci se po 15 letech znovu během Vánoc setkají na střední škole a spolu přehodnocují svou minulost, přítomnost a budoucnost. Bývalí spolužiaci sa po 15 rokoch znova počas Vianoc stretnú na strednej škole a spolu prehodnocujú svoju minulosť, prítomnosť a budúcnosť. V roku 2007 si starší ročník Brookswood High vyslúžil prezývku \"prekliata trieda\" po sérii nešťastných udalostí. Teraz, o 15 rokov neskôr, sa vrátili domov na svoje stretnutie zo strednej školy. Elle, bývalá predsedníčka triedy, najlepšia absolventka a \"s najväčšou pravdepodobnosťou úspešná\", vedie organizáciu stretnutia. Bohužiaľ, ako je už zvykom,... napriek dokonalej príprave veci nevychádzajú, a Elle je nútená spojiť sa s Devinom, bývalým podpredsedom triedy a rebelom. Počas prechádzania touto križovatkou sa Elle pokúša znovu spojiť so svojou stredoškolskou láskou Kamom, ktorý je rovnako ako ona posadnutý kariérou. Medzitým Katie a Jay, kedysi zvolení za \"najkrajší pár\", teraz zakrývajú problémy vo vzťahu, snažiac sa udržať zdanie šťastného manželstva. Samantha, kedysi sociálne neistá a teraz úspešná moderátorka spravodajstva, je pripravená ukázať všetkým svoju premenu, zatiaľ čo čaká na správu, či získala vysnívanú prácu. Počas ich stretnutia sa bývalí spolužiaci navzájom vyzývajú, aby si pripomenuli, kým boli, kým sú a kým chcú byť. A keď sa čas ich veľkého stretnutia na Štedrý večer kráti, táto \"prekliata trieda\" si uvedomuje, že nie je nič také úžasné ako starý priateľ.",
-          "category": "Komedie"
-        },
-        {
-          "title": "Mentalista",
-          "start": "2026-12-16T12:40:00Z",
-          "stop": "2026-12-16T13:35:00Z",
-          "description": "Patrick pomáhá vyšetřovat vraždu státní zástupkyně. Stopy vedou do bio farmy. Jane se tam vetře, a když přijede FBI, stane se vyjadnavačem a odhalí vražedkyni. Mezitím Rigsby s Van Peltovou požádají La Rocheho o pomoc v případě odposlechů. Protože La Roche dluží Patrickovi laskavost, pustí se do pátrání. Při obhlídce vytipovaného skladiště je smrtelně zraněn výstřelem z nastražené zbraně. Za novým prípadom prichádza Patrick Jane do Mexika. Odmietol letieť s tímom FBI v lietadle a radšej prišiel svojím novým obytným autom. Na mieste vyšetrujú vraždu verejnej obhajkyne ktorej telo bolo nájdené v jednom mestečku blízko hraníc s Texasom. Všetko nasvedčuje tomu, že bola obeťou drogového kartelu. Jane však objavia asi kilometrový tunel, ktorým bola obeť prenesená na miesto. Na druhej strane v Texase vylezie Jane na súkromnom pozemku. Jeho majiteľ o tunela vedel, ale nie je vrahom,... iba telo našiel a tunelom preniesol do Mexika, aby nemal problémy s políciou.",
-          "category": "Krimi"
-        },
-        {
-          "title": "Vijesti u 14:00",
-          "start": "2026-12-16T13:00:00Z",
-          "stop": "2026-12-16T13:30:00Z",
-          "description": "Pregled najvažnijih informacija iz zemlje i svijeta.",
-          "category": null
-        },
         {
           "title": "Operacija svemir",
           "start": "2026-12-16T13:30:00Z",
@@ -1238,118 +979,6 @@
       "source": "epg.lat",
       "programmes": [
         {
-          "title": "Ano, šéfe",
-          "start": "2026-12-15T22:55:00Z",
-          "stop": "2026-12-16T00:00:00Z",
-          "description": "Restaurace Rybárna / Pardubice Jsme tu proto, abyste v hospodách nejedli blafy! Pan Karel má v pronájmu restauraci Rybárna v Pardubicích. Dostal se však mezi dva mlýnské kameny: má problém s majitelem i se zaměstnanci. A ve Zdeňkově návštěvě vidí svou poslední záchranu. Uvádí Zdeněk Pohlreich.Restaurace Rybárna / Pardubice Jsme tu proto, abyste v hospodách nejedli blafy! Pan Karel má v pronájmu restauraci Rybárna v Pardubicích. Dostal se však mezi dva mlýnské kameny: má problém... s majitelem i se zaměstnanci. A ve Zdeňkově návštěvě vidí svou poslední záchranu. Uvádí Zdeněk Pohl reich. (2011).",
-          "category": null
-        },
-        {
-          "title": "Policie v akci",
-          "start": "2026-12-16T00:00:00Z",
-          "stop": "2026-12-16T00:50:00Z",
-          "description": "Čtyři případy, čtyři lidské osudy. Reální policisté, případy ukazující skutečný život a volání o pomoc.",
-          "category": null
-        },
-        {
-          "title": "Komisař Rex",
-          "start": "2026-12-16T00:50:00Z",
-          "stop": "2026-12-16T01:40:00Z",
-          "description": "Při tréninku vídeňského hokejového mužstva došlo ke tragické události - jeden hráč se náhle zhroutil mrtvý na led. Patologové určili jako příčinu smrti předávkování inzulínem. A ve výstroji nebožtíka našli policisté dost neobvykle upravený nákolenní chránič: byl obohacený o ukrytou dutou jehlu, která při prvním nárazu na mantinel vstříkla do těla oběti smrtící substanci. Telefonický teror. Před Vánoci bývají lidé naladěni smířlivě a snaží se k sobě navzájem chovat slušněji než jindy. Zločinci ale bohužel ve své činnosti neustávají ani v době balení dárků a pečení cukroví, komisař Moser a jeho čtyřnohý kamarád tedy budou muset pracovat. Došlo totiž k únosu syna známého advokáta. Případ se zkomplikuje záměnou chlapce za jiného, ale přesto se Rex brzy vydává po správné stopě. Cestou ho čeká dramatické setkání s jedovatou kobrou. Teprve když jsou všechny děti doma u rozsvíceného... stromečku, může i Rex přijmout skvělý dárek od parťáků z kriminálky..",
-          "category": "Krimi"
-        },
-        {
-          "title": "Komisař Rex",
-          "start": "2026-12-16T01:40:00Z",
-          "stop": "2026-12-16T02:25:00Z",
-          "description": "Na vyhlídkové terase výškové budovy došlo ke krátké potyčce neznámého muže a mladé ženy, ta vzápětí přepadla přes zábradlí a zabila se. Policisté učinili překvapivý nález: mrtvá měla v ústech tarotovou kartu s názvem Věž a v kapse pozvánku na onu terasu. Pisatel sliboval, že jí tam odhalí budoucnost. Vyšetřování prokázalo, že zavražděná měla ve zvyku navštěvovat věštkyni. Zatímco kriminalisté obcházejí vědmy, aby našli tu pravou, dojde k dalšímu hrdelnímu zločinu. A oběť má u sebe opět... tarotovou kartu. Kdy tato úděsná partie skončí.",
-          "category": "Krimi"
-        },
-        {
-          "title": "Máme rádi Česko",
-          "start": "2026-12-16T02:25:00Z",
-          "stop": "2026-12-16T03:55:00Z",
-          "description": "M. Němec, M. Písařík, F. Cíl, M. Maurerová, L. Pernetová, K. Oltová Zábavný pořad Máme rádi Česko opět prověří nejen znalosti diváků, ale především vědomosti českých celebrit. Co všechno vědí o České republice? To se dozvíte v zábavné show, kterou vás provede Libor Bouček. V roli kapitánů se opět proti sobě postaví Jakub Prachař a Vojta Kotek. Dále účinkují M. Němec, M. Písařík, F. Cíl, M. Maurerová, L. Pernetová a K. Oltová. Režie M. Čech.",
-          "category": null
-        },
-        {
-          "title": "Inkognito",
-          "start": "2026-12-16T03:55:00Z",
-          "stop": "2026-12-16T04:55:00Z",
-          "description": "V zábavné show Inkognito se čtveřice osobností snaží uhodnout profesi jednotlivých hostů nebo jejich identitu. Pobavte se nečekanými myšlenkami a hádejte společně s nimi. Moderuje Libor Bouček.",
-          "category": null
-        },
-        {
-          "title": "Nový den",
-          "start": "2026-12-16T04:55:00Z",
-          "stop": "2026-12-16T05:00:00Z",
-          "description": "Všechny informace pro úspěšný start vašeho dne na jednom místě. Exkluzivní hosté, zprávy, počasí i sport.",
-          "category": null
-        },
-        {
-          "title": "Nový den",
-          "start": "2026-12-16T05:00:00Z",
-          "stop": "2026-12-16T05:55:00Z",
-          "description": "Všechny informace pro úspěšný start vašeho dne na jednom místě. Exkluzivní hosté, zprávy, počasí i sport.",
-          "category": null
-        },
-        {
-          "title": "M*A*S*H",
-          "start": "2026-12-16T05:55:00Z",
-          "stop": "2026-12-16T06:25:00Z",
-          "description": null,
-          "category": "Drama"
-        },
-        {
-          "title": "M*A*S*H",
-          "start": "2026-12-16T06:25:00Z",
-          "stop": "2026-12-16T07:00:00Z",
-          "description": null,
-          "category": "Drama"
-        },
-        {
-          "title": "M*A*S*H",
-          "start": "2026-12-16T07:00:00Z",
-          "stop": "2026-12-16T07:30:00Z",
-          "description": null,
-          "category": "Drama"
-        },
-        {
-          "title": "M*A*S*H",
-          "start": "2026-12-16T07:30:00Z",
-          "stop": "2026-12-16T08:05:00Z",
-          "description": null,
-          "category": "Komedie"
-        },
-        {
-          "title": "Modrý kód",
-          "start": "2026-12-16T08:05:00Z",
-          "stop": "2026-12-16T09:30:00Z",
-          "description": "Jste na urgentním příjmu. Začíná boj o život. Na urgentu nemocnice Rubava bojují o život Davidovy přítelkyně Karin. Karin odchádza ráno od Davida, ale prepadne ju lupič a bodne nožom. Aj keď David práve prežíva najhoršiu fázu svojej choroby, musí sa prebrať a vyraziť von, aby svojou milenku zachránil. Vo chvíli, keď sa David kvôli Karin nečakane zjaví v nemocnici, vrchná sestra Mery ho požiada, aby sa pozrel aj na inú pacientku. To však len zhorší už aj tak dosť napäté vzťahy lekárov na urgente. Ste na urgentnom príjme, začína sa boj o život. Modrý kód sa vyhlasuje pri neštandardných situáciách, od... náhleho ohrozenia pacienta na živote až po mimoriadnu udalosť, napríklad hromadné nešťastie, kedy musí byť v pohotovosti celé oddelenie a všetky zložky záchranného zboru. Verne zobrazuje realitu lekárskeho prostredia, pretože na jeho príprave spolupracoval široký tím odborných poradcov z radov záchranárov a lekárov.",
-          "category": "Drama"
-        },
-        {
-          "title": "Polabí",
-          "start": "2026-12-16T09:30:00Z",
-          "stop": "2026-12-16T10:55:00Z",
-          "description": "Vlasta nemůže věřit, že by František mohl udělat něco takového. Ale čeká ji ještě větší překvapení. František si totiž na něco vzpomněl. Martin s Emmou významně postoupili v případu. Olga se vrací z lázní, co řekne na novinky v domě? Hynek se nechce vázat. Ale proč? Kde vzal Valenta tolik peněz? Co má Karas v úmyslu.",
-          "category": "Rodinný"
-        },
-        {
-          "title": "Komisař Rex",
-          "start": "2026-12-16T10:55:00Z",
-          "stop": "2026-12-16T11:55:00Z",
-          "description": "Teror po telefonu Kateřina Lenzová právě řídila auto, když jí kdosi zavolal na mobilní telefon a začal ji vydírat. Rozrušená mladá žena tuto krizovou situaci nezvládla a havarovala. Svědkové nehody jí už nemohli pomoci, zaslechli ale ještě poslední hrozby ze sluchátka. Zdrcený manžel oběti komisaři Brandtnerovi sděluje, že nešlo o první vyděračský telefonát. V jedné vídeňské restauraci vybuchne nástražná puma a kromě moha lidí zabije i ruského zástupce ministerstva obchodu pro Evropu - Žukova. Policie je na místě téměř okamžitě a také se jí brzy podaří identifikovat útočníka. Ten se snaží utéci, ale v patách má policistu - psovoda a jeho psa Rexe. Policista je však zastřelen a pes zraněn. Na místě zasahuje i komisař Richard Moser, který atentátníka těžce zraní. Rozbíhá se vyšetřování, ale Mosera navíc zajímá i osud Rexe. Pokud pes nebude... akceptovat nového pána, bude zřejmě utracen. Rex teskní po pánovi, nežere nepije a nikoho nechce poslouchat . Moser však ví, jak na něj, a tak ho Rex přijímá jako svého pána. Komisař bere psa s sebou na místo činu a Rex ho navede na důležitou stopu a pak dokonce pronásleduje i skutečného pachatele. Záhada je vyřešena a Rex se stává plnohodnotným členem policejního oddělení.",
-          "category": "Akční"
-        },
-        {
-          "title": "Komisař Rex",
-          "start": "2026-12-16T11:55:00Z",
-          "stop": "2026-12-16T12:55:00Z",
-          "description": "Zaměstnanec ochranky Bacher nemírně pije. V takovém stavu je tím nebezpečnější, že má v držení služební zbraň. Jednoho dne mu alkohol zatemní mozek, on nejdřív surově zbije manželku a pak ji zastřelí. Jeho dvěma vyděšeným dětem se podaří uprchnout z domova. Celý den bloudí ulicemi Vídně a skrývají se před otcem, který po nich pase s úmyslem zabít je i sebe. Bude rychlejší policie, nebo opilý šílenec. Kriminalisti pátrajú po páchateľovi ozbrojeného prepadnutia, ktoré sa skončilo vraždou. Spôsob prevedenia lúpeže ukazuje na Moritza Holluba, nedávno prepusteného z väzenia po odpykaní päťročného trestu. Mladík je bez práce a bez vlastnej strechy nad hlavou, žije u sestry a ľudia v dome sa na neho pozerajú cez prsty. Vyšetrovanie síce preukáže Moritzovu nevinu, susedom ale stačí obyčajný záujem polície o nepohodlného podnájomníka. Nenávisť sa stupňuje natoľko, že sa schyľuje k lynčovaniu.... Stačí málo, aby ľudia stratili akékoľvek zábrany... V. 8 - Sissi.",
-          "category": "Krimi"
-        },
-        {
           "title": "Máme rádi Česko",
           "start": "2026-12-16T12:55:00Z",
           "stop": "2026-12-16T14:40:00Z",
@@ -1798,104 +1427,6 @@
       "logo": "https://www.sms.cz/kategorie/televize/bmp/loga/velka/seznamcztv.png",
       "source": "epg.lat",
       "programmes": [
-        {
-          "title": "Sudá a lichá",
-          "start": "2026-12-15T21:15:00Z",
-          "stop": "2026-12-15T23:50:00Z",
-          "description": "Jedna z nejproslulejších komedií dvojice Bud Spencer a Terence Hill. Tentokrát opět musí oba kumpáni spojit síly, aby společně zlikvidovali bandu, která chce zabránit loďstvu Spojených států ve vítězství v soutěži námořních sil. Pomocí různých sázek, her a soutěží se oba dostanou až do samotného hlavního stanu zločineckého gangu. Film je plný divokých honiček na souši i na moři, nekonečných rvaček a hráčských fint. Floridské pobřeží hostí sportovní hry, kde změří síly ti nejlepší z nejlepších amerického námořnictva, pěchoty i letectva. Fair play ale ohrožuje mafie, která podvody a vyhrožováním ohýbá výsledky a vydělává na sázkách. K tajnému úkolu je tak povolán poručík Johnny Ferpo, aby hazardní podsvětí odhalil. Ještě před tím ho však čeká náročnější mise: přesvědčit svého odcizeného bratra, s nímž ho pojí snad jen otcovo příjmení a láska k fazolím na cibulce, aby se k němu přidal. Charlie Ferpo ale... se světem hazardu nadobro skončil a úplně mu stačí jezdit se svým kamionem. Aby bratra přesvědčil, bu de se Johnny muset uchýlit k tvrdšímu vyjednávání. Jako třeba prohrát Charlieho tirák v pokeru nebo mu nalhat, že jejich taťka oslepl a nutně potřebuje peníze na operaci. A to je teprve začátek jejich eskapád, při setkání s mafií budou navíc lítat pánve, tága i kulečníkové koule a samozřejmě také facky.",
-          "category": "Akční"
-        },
-        {
-          "title": "Profesionálové",
-          "start": "2026-12-15T23:50:00Z",
-          "stop": "2026-12-16T01:00:00Z",
-          "description": "U Bodieho se něco děje. Všechno má ale svůj důvod. Bodie se účastní náročného výcviku, který však zatím absolvuje s nepříliš působivými výsledky. Cowley tento stav sleduje s obavou, protože na svůj tým má jen ty největší nároky. I Doyle nechápe, co se děje. Bodie má však jeden skrytý důvod.",
-          "category": "Akční"
-        },
-        {
-          "title": "Profil zločinu",
-          "start": "2026-12-16T01:00:00Z",
-          "stop": "2026-12-16T01:55:00Z",
-          "description": "Kdo nechá na hotelu dvě děti a jde na romantickou večeři. Osmiletého Quentina a osmnáctiměsíční Manon nechali rodiče na hotelu samotné, aby si užili romantickou večeři v Paříži. Tak alespoň zní jejich verze, která však brzy dostává velké trhliny. Obyčejné bistro proti nemocnici má být místem romantické večeře? A jak to, že tam seděla téměř po celou dobu žena sama a vypadala velmi nervózně. Všichni v policejním týmu vědí, že mají velmi málo času, aby měli naději, že děti najdou. Není čas na lži a vytáčky.",
-          "category": "Krimi"
-        },
-        {
-          "title": "Profil zločinu",
-          "start": "2026-12-16T01:55:00Z",
-          "stop": "2026-12-16T02:50:00Z",
-          "description": "Kdo věří na reinkarnaci, má v tomto případě jasno. Tým komisaře Rochera má jen 48 hodin na to, aby vyšetřil vraždu, která se udála již před mnoha lety. Tehdy zemřel sedmnáctiletý chlapec za dost zvláštních okolností. Přezkoumání případu iniciuje matka, protože se kvapem blíží termín, kterým by se případ stal promlčeným.",
-          "category": "Krimi"
-        },
-        {
-          "title": "JAG",
-          "start": "2026-12-16T02:50:00Z",
-          "stop": "2026-12-16T03:35:00Z",
-          "description": "V místě posádky na Key West dojde k vraždě člověka, který k armádě nepříslušel. Začíná vojenský soud s obviněným seržantem, který měl soka v lásce sprovodit ze světa. Na místo přijíždí Harm, Mac a také Coatesová, jež má zasednout v porotě. Nicméně, opravdu je tento muž vinen. Rabb a MacKenzie jsou posláni, aby se zúčastnili vojenského soudu v případu vraždy civilisty v místě posádky na Key West. Měl ji spáchat seržant z místní letecké základny z důvodu žárlivosti. Rabba s MacKenziovou doprovází seržant Coatesová, která se na místě dostane přímo mezi členy poroty. Contesová a následně i Rabb však brzy pochopí, že vrahem je někdo jiný než obviněný.",
-          "category": "Akční"
-        },
-        {
-          "title": "Moje místa: Pavel Nečas",
-          "start": "2026-12-16T03:35:00Z",
-          "stop": "2026-12-16T04:10:00Z",
-          "description": "Pavel Nečas Bytostný optimista proslul rolemi gaunerů. A je vášnivý sportovec. Proto Blanku Kubíkovou vzal na charitativní golfový turnaj. A taky do vesnice, kde se natáčel seriál Okresní přebor. Pochází z Hodonína, konzervatoř vystudoval v Brně, jako divadelní herec se prosadil v Ostravě - a pak se náhodou dostal na pražskou Fidlovačku. Tady, ve své bývalé šatně, před kamerou našel poklady. Jaké? Proč tomuto angažmá Pavel Nečas vděčí - mimo krásných rolí - i za syna? Jak Pavel vzpomíná na natáčení dnes už kultovního seriálu Okresní přebor? Kam chodí na obědy s Václavem Upírem Krečím? A co o něm prozradil špičkový hokejista Jakub Voráček.",
-          "category": null
-        },
-        {
-          "title": "Dempsey a Makepeaceová",
-          "start": "2026-12-16T04:10:00Z",
-          "stop": "2026-12-16T05:00:00Z",
-          "description": "Zločinci unesou jedenáctiletou Lucy, dceru ženy, která má v roli korunní svědkyně vypovídat u soudu proti nebezpečnému drogovému překupníkovi Burtonovi. Dempsey je bezmocný a zoufalý. Až ho nakonec napadne jediné řešení. Musí přemluvit ke spolupráci někoho, kdo zná Burtonovy přátele a zejména samotného únosce. Tím, kdo může policii v této nouzové situaci pomoci nejvíce, se ukázal být Keith Lymon - muž, jehož Dempsey před časem zatkl a jenž slíbil, že se mu za to pomstí. Se Spikingsovým... požehnáním Dempsey pomůže Lymonovi k útěku z vězení. Zprvu se zdá, že důvěra ve zločince Lymonova typu by la skutečným bláznovstvím. Nakonec však policisté s jeho pomocí najdou unesenou dívku a Lymon je za svou pomoc propuštěn na svobodu. Jeho děj se odehrává v Londýně, kam v rámci policejní výměny přilétá poručík N.Y.P.D. James Dempsey. Je přidělen k zvláštnímu oddělení policie SI-10 pod velením detektiva superintendanta Gordona Spikingse, kde je mu jako partnerka přidělena seržantka Harriet Makepeaceová. Titulní postavy ztvárnili Michael Brandon a Glynis Barberová, kteří se v reálném životě v roce 1989 stali manželi. Poručík James Dempsey odjíždí z New Yorku, kde jej pálí půda pod nohama, na roční stáž do... Londýna. Jeho britský nadřízený Spikings jej dá dohromady se seržantkou Harriet Makepeaceovou, spolu zač nou řešit první případ, odstartovaný vraždou policejního informátora na jatkách. Pátrají po šmelení s kaviárem a dostanou se až ke zneužitému Harrietinu strýčkovi a raketovým hlavicím.",
-          "category": "Akční"
-        },
-        {
-          "title": "Kojak",
-          "start": "2026-12-16T05:00:00Z",
-          "stop": "2026-12-16T06:05:00Z",
-          "description": "Šperky oslní nejen ženy, ale také zloděje a vrahy. Poctivci chtějí drahokamy ukázat v pravém světle, což se jim může velice nevyplatit. Člen vedení klenotnické firmy Maximilian Krouse je zavražděn poté, co tajně fotografuje nelegální činnost ve vlastním podniku. Kojak brzy zjistí, že firma slouží jako překladiště kradených šperků. Stopy vedou k propuštěnému recidivistovi i vlivnému zákulisnímu hráči, který se snaží zůstat stranou. Kojak rozehraje riskantní hru, aby odhalil skutečného strůjce vraždy.",
-          "category": "Drama"
-        },
-        {
-          "title": "Profil zločinu",
-          "start": "2026-12-16T06:05:00Z",
-          "stop": "2026-12-16T07:10:00Z",
-          "description": "Kdo nechá na hotelu dvě děti a jde na romantickou večeři. Osmiletého Quentina a osmnáctiměsíční Manon nechali rodiče na hotelu samotné, aby si užili romantickou večeři v Paříži. Tak alespoň zní jejich verze, která však brzy dostává velké trhliny. Obyčejné bistro proti nemocnici má být místem romantické večeře? A jak to, že tam seděla téměř po celou dobu žena sama a vypadala velmi nervózně. Všichni v policejním týmu vědí, že mají velmi málo času, aby měli naději, že děti najdou. Není čas na lži a vytáčky.",
-          "category": "Krimi"
-        },
-        {
-          "title": "Profil zločinu",
-          "start": "2026-12-16T07:10:00Z",
-          "stop": "2026-12-16T08:20:00Z",
-          "description": "Kdo věří na reinkarnaci, má v tomto případě jasno. Tým komisaře Rochera má jen 48 hodin na to, aby vyšetřil vraždu, která se udála již před mnoha lety. Tehdy zemřel sedmnáctiletý chlapec za dost zvláštních okolností. Přezkoumání případu iniciuje matka, protože se kvapem blíží termín, kterým by se případ stal promlčeným.",
-          "category": "Krimi"
-        },
-        {
-          "title": "JAG",
-          "start": "2026-12-16T08:20:00Z",
-          "stop": "2026-12-16T09:15:00Z",
-          "description": "V místě posádky na Key West dojde k vraždě člověka, který k armádě nepříslušel. Začíná vojenský soud s obviněným seržantem, který měl soka v lásce sprovodit ze světa. Na místo přijíždí Harm, Mac a také Coatesová, jež má zasednout v porotě. Nicméně, opravdu je tento muž vinen. Rabb a MacKenzie jsou posláni, aby se zúčastnili vojenského soudu v případu vraždy civilisty v místě posádky na Key West. Měl ji spáchat seržant z místní letecké základny z důvodu žárlivosti. Rabba s MacKenziovou doprovází seržant Coatesová, která se na místě dostane přímo mezi členy poroty. Contesová a následně i Rabb však brzy pochopí, že vrahem je někdo jiný než obviněný.",
-          "category": "Akční"
-        },
-        {
-          "title": "JAG",
-          "start": "2026-12-16T09:15:00Z",
-          "stop": "2026-12-16T10:20:00Z",
-          "description": "Rabb s Mac odlétají do Afghánistánu, aby převezli k americkému soudu dezertéra, který býval důstojníkem speciálních služeb. Když se zdá, že se transport povede bez problému, Afghánci náhle poruší dohodu a chtějí muže postavit před svůj vlastní soud. Nastává patová situace. Rabb a MacKenzie jsou vysláni do Afghanistánu, aby tam nalezli a pak před soud dopravili amerického dezertéra, bývalého důstojníka speciálních služeb. To se jim sice podaří, ale afghánská vláda poruší dohodu a chyceného postaví před vlastní soud. Přesto Rabb a MacKenzie dokážou zajistit takový rozsudek, který je spravedlivý.",
-          "category": "Akční"
-        },
-        {
-          "title": "Sudá a lichá",
-          "start": "2026-12-16T10:20:00Z",
-          "stop": "2026-12-16T12:45:00Z",
-          "description": "Jedna z nejproslulejších komedií dvojice Bud Spencer a Terence Hill. Tentokrát opět musí oba kumpáni spojit síly, aby společně zlikvidovali bandu, která chce zabránit loďstvu Spojených států ve vítězství v soutěži námořních sil. Pomocí různých sázek, her a soutěží se oba dostanou až do samotného hlavního stanu zločineckého gangu. Film je plný divokých honiček na souši i na moři, nekonečných rvaček a hráčských fint. Floridské pobřeží hostí sportovní hry, kde změří síly ti nejlepší z nejlepších amerického námořnictva, pěchoty i letectva. Fair play ale ohrožuje mafie, která podvody a vyhrožováním ohýbá výsledky a vydělává na sázkách. K tajnému úkolu je tak povolán poručík Johnny Ferpo, aby hazardní podsvětí odhalil. Ještě před tím ho však čeká náročnější mise: přesvědčit svého odcizeného bratra, s nímž ho pojí snad jen otcovo příjmení a láska k fazolím na cibulce, aby se k němu přidal. Charlie Ferpo ale... se světem hazardu nadobro skončil a úplně mu stačí jezdit se svým kamionem. Aby bratra přesvědčil, bu de se Johnny muset uchýlit k tvrdšímu vyjednávání. Jako třeba prohrát Charlieho tirák v pokeru nebo mu nalhat, že jejich taťka oslepl a nutně potřebuje peníze na operaci. A to je teprve začátek jejich eskapád, při setkání s mafií budou navíc lítat pánve, tága i kulečníkové koule a samozřejmě také facky.",
-          "category": "Akční"
-        },
-        {
-          "title": "Kojak",
-          "start": "2026-12-16T12:45:00Z",
-          "stop": "2026-12-16T13:50:00Z",
-          "description": "Není policista jako policista. Převlek je však vhodný způsob, jak zapadnout do davu. Skupina zločinců chystá odvážnou loupež, při níž se vydává za policisty a zneužívá policejní radiové frekvence. Když je jeden z členů gangu zabit, policie získá jedinou stopu - záhadnou mapu. Kojak postupně rozkrývá plán, který má paralyzovat celé okolí a v poslední chvíli se snaží vší silou zamezit ozbrojenému útoku na policii.",
-          "category": "Drama"
-        },
         {
           "title": "Profil zločinu",
           "start": "2026-12-16T13:50:00Z",
@@ -5121,7 +4652,7 @@
         {
           "title": "Cesty víry",
           "start": "2026-12-20T11:50:00Z",
-          "stop": "2026-12-21T13:50:00Z",
+          "stop": "2026-12-21T14:00:00Z",
           "description": "Dokument o pražském arcibiskupovi Stanislavu Přibylovi. Pohled za kulisy vznešených církevních obřadů, sonda do nitra člověka, který zastává společensky významnou pozici. Režie B. Jetelina",
           "category": "Náboženské"
         },
@@ -5359,7 +4890,7 @@
         {
           "title": "Cesty víry",
           "start": "2026-12-21T13:10:00Z",
-          "stop": "2026-12-22T15:10:00Z",
+          "stop": "2026-12-22T15:20:00Z",
           "description": "Dokument o pražském arcibiskupovi Stanislavu Přibylovi. Pohled za kulisy vznešených církevních obřadů, sonda do nitra člověka, který zastává společensky významnou pozici. Režie B. Jetelina",
           "category": "Náboženské"
         },
@@ -5723,7 +5254,7 @@
         {
           "title": "Cesty víry",
           "start": "2026-12-23T04:15:00Z",
-          "stop": "2026-12-24T06:15:00Z",
+          "stop": "2026-12-24T06:25:00Z",
           "description": "Dokument o pražském arcibiskupovi Stanislavu Přibylovi. Pohled za kulisy vznešených církevních obřadů, sonda do nitra člověka, který zastává společensky významnou pozici. Režie B. Jetelina",
           "category": "Náboženské"
         },
@@ -6018,7 +5549,7 @@
         {
           "title": "Panorama",
           "start": "2026-12-16T11:05:00Z",
-          "stop": "2026-12-17T02:05:00Z",
+          "stop": "2026-12-17T05:21:00Z",
           "description": "Aktuální povětrnostní zpravodajství pohledem panoramatických kamer",
           "category": null
         },
@@ -6046,7 +5577,7 @@
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-16T11:55:00Z",
-          "stop": "2026-12-20T15:45:00Z",
+          "stop": "2026-12-20T05:27:00Z",
           "description": "Záznam utkání hlavní skupiny (Polsko, Katovice)",
           "category": "Sport"
         },
@@ -6060,7 +5591,7 @@
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-16T14:20:00Z",
-          "stop": "2026-12-20T23:30:00Z",
+          "stop": "2026-12-20T10:54:00Z",
           "description": "Přímý přenos utkání hlavní skupiny (Polsko, Katovice)",
           "category": "Sport"
         },
@@ -6193,7 +5724,7 @@
         {
           "title": "Maxa liga 2026/2027",
           "start": "2026-12-17T08:45:00Z",
-          "stop": "2026-12-24T01:52:00Z",
+          "stop": "2026-12-23T23:52:00Z",
           "description": "Přímý přenos utkání 34. kola druhé nejvyšší ligy mužů",
           "category": "Sport"
         },
@@ -6228,14 +5759,14 @@
         {
           "title": "MČR v plavání 2026",
           "start": "2026-12-17T15:00:00Z",
-          "stop": "2026-12-20T03:00:00Z",
+          "stop": "2026-12-20T01:04:00Z",
           "description": "Přímý přenos závodů 1. dne domácího šampionátu v krátkém bazénu a 6. kola Českého poháru Arena Cup",
           "category": "Sport"
         },
         {
           "title": "CEV Liga mistryň 2026/2027",
           "start": "2026-12-17T16:00:00Z",
-          "stop": "2026-12-23T11:20:00Z",
+          "stop": "2026-12-23T10:00:00Z",
           "description": "Přímý přenos 6. utkání 4. kola (Turecko)",
           "category": "Sport"
         },
@@ -7278,7 +6809,7 @@
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-23T11:55:00Z",
-          "stop": "2026-12-29T02:55:00Z",
+          "stop": "2026-12-29T02:45:00Z",
           "description": "Záznam finálového utkání (Polsko, Katovice)",
           "category": "Sport"
         },
